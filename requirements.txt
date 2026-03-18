@@ -1,0 +1,9 @@
+streamlit>=1.55
+numpy>=2.4
+sounddevice>=0.5
+faster-whisper>=1.2
+langgraph>=1.0.10
+langchain-ollama>=1.0
+langchain-core>=1.2
+python-dotenv>=1.2
+vaderSentiment>=3.3
